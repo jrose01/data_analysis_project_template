@@ -1,0 +1,63 @@
+# --- Data folders (keep structure, ignore contents) ---
+data/*
+!data/.gitkeep
+
+# --- Common data file formats ---
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.sav
+*.sas7bdat
+*.dta
+*.rda
+*.rds
+*.RData
+*.feather
+*.parquet
+*.pkl
+*.pickle
+
+# --- System / Environment files ---
+## For R and Python projects:
+.DS_Store
+Thumbs.db
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# --- IDE / Editor files ---
+.vscode/
+.Rproj
+*.Rproj
+.idea/
+## For Stata projects:
+*.dta~
+*.smcl
+*.log
+*.fmt
+*.flg
+*.old
+*.tmp
+*.backup
+*.autosave
+*.ps
+## For SAS projects:
+*.sas7bcat
+*.sas7bvew
+*.sas7bndx
+*.sas7bdat~
+*.sas7btmp
+*.sas7bpgm
+*.sas7bprint
+*.sas7bslb
+*.sas7bfile
+*.sas7binc
+*.sas7bmac
+*.sas7btrg
+*.sas7bxml
+*.sas7bsgml
+*.sas7bhtml
